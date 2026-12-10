@@ -147,10 +147,10 @@ python src/pipeline.py
 ## Deliverables
 
 - [x] Proposal: this README
-- [ ] Source code and run instructions
+- [x] Source code and run instructions
 - [x] Presentation slides (week 15): `slides/`
 - [x] Demo video: `demo/dashboard-demo.mp4`
-- [ ] Final report, with the contributions record
+- [x] Final report, with the contributions record: `report/final-report.md`
 
 ## Data and licensing
 

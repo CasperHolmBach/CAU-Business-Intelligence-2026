@@ -204,7 +204,7 @@ Details in `report/error-analysis.md`.
 - **Five hits.** The results say nothing about small games, new games or games with no update history.
 - **An undocumented source.** The monthly review counts come from a Steam page with no documentation. Steam can change or remove it at any time; the snapshot protects this analysis, not a tool used day to day.
 
-**Next steps:** mark the sale months to separate sales from updates; add the seasonal-naive baseline; fix the Helldivers 2 labels and rerun with corrected labels; analyse review text if it becomes available.
+**Next steps:** get price history to separate discounts from updates; add the seasonal-naive baseline; fix the Helldivers 2 labels and rerun with corrected labels; analyse review text if it becomes available.
 
 ## 7. Use of AI tools
 
@@ -238,6 +238,7 @@ Every piece of work below is a commit in the course repository (`projects/Epitec
 | Run instructions (newer data and label check) | `a79f7ef` |
 | Task plan update | `9d7a35d` |
 | Text fixes in README, method and error analysis | `0818c5f` |
+| Deliverables ticked in the README, report next steps updated | this commit |
 | New dashboard built around the recommendation (six pages) | written by Yanis, added to the course folder by Aloys in `ec841b0` |
 
 ### Luc Simon, developer
@@ -261,12 +262,12 @@ Every piece of work below is a commit in the course repository (`projects/Epitec
 | Data model and ETL pipeline diagram | `8560c32` |
 | Yanis's new dashboard copied into the course folder and checked (all six pages run) | `ec841b0` |
 | Final report and contributions record | this file |
-| ETL diagram updated with the recommendation step | this commit |
+| ETL diagram updated with the recommendation step | `2aaed76` |
 
 ### Commits per person
 
 | | Yanis | Luc | Aloys |
 | --- | --- | --- | --- |
-| Commits in `projects/Epitech42`, this report included | 17 | 12 | 4 |
+| Commits in `projects/Epitech42`, this report included | 18 | 12 | 4 |
 
 This counts commits, not hours, and commits differ in size: building the pipeline and the dashboard took far longer than setting up the folders.
