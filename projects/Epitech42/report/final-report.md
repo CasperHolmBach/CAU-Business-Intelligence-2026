@@ -238,7 +238,8 @@ Every piece of work below is a commit in the course repository (`projects/Epitec
 | Run instructions (newer data and label check) | `a79f7ef` |
 | Task plan update | `9d7a35d` |
 | Text fixes in README, method and error analysis | `0818c5f` |
-| Deliverables ticked in the README, report next steps updated | this commit |
+| Deliverables ticked in the README, report next steps updated | `66566e5` |
+| Final presentation slides (added to the repository) | this commit |
 | New dashboard built around the recommendation (six pages) | written by Yanis, added to the course folder by Aloys in `ec841b0` |
 
 ### Luc Simon, developer
@@ -268,6 +269,6 @@ Every piece of work below is a commit in the course repository (`projects/Epitec
 
 | | Yanis | Luc | Aloys |
 | --- | --- | --- | --- |
-| Commits in `projects/Epitech42`, this report included | 18 | 12 | 4 |
+| Commits in `projects/Epitech42`, this report included | 19 | 12 | 4 |
 
 This counts commits, not hours, and commits differ in size: building the pipeline and the dashboard took far longer than setting up the folders.

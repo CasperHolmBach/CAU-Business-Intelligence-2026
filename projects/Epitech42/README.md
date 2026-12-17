@@ -141,7 +141,7 @@ python src/pipeline.py
 | `dashboard/` | the Streamlit dashboard |
 | `docs/` | data description, method, ETL diagram, recommendation and its tests |
 | `report/` | figures and the final report |
-| `slides/` | the week 15 presentation slides |
+| `slides/` | the week 15 and final presentation slides |
 | `demo/` | the dashboard demo video |
 
 ## Deliverables
@@ -149,6 +149,7 @@ python src/pipeline.py
 - [x] Proposal: this README
 - [x] Source code and run instructions
 - [x] Presentation slides (week 15): `slides/`
+- [x] Final presentation slides: `slides/Epitech42_Final_Presentation.pptx`
 - [x] Demo video: `demo/dashboard-demo.mp4`
 - [x] Final report, with the contributions record: `report/final-report.md`
 
